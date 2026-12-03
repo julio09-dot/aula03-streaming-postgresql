@@ -1,0 +1,29 @@
+@@TITLE Etapa 2 - Insercao dos 20 registros
+streaming=# INSERT INTO conteudos (nome, duracao_min, nota) VALUES
+streaming-#     ('Breaking Bad',        47, 4.9),
+streaming-#     ('Stranger Things',     51, 4.7),
+streaming-#     ('The Crown',           58, 4.5),
+streaming-#     ('Dark',                53, 4.6),
+streaming-#     ('Black Mirror',        61, 4.4),
+streaming-#     ('The Mandalorian',     42, 4.1),
+streaming-#     ('Wednesday',           49, 4.3),
+streaming-#     ('The Boys',            62, 4.5),
+streaming-#     ('Peaky Blinders',      57, 4.8),
+streaming-#     ('La Casa de Papel',    50, 4.0),
+streaming-#     ('Round 6',             54, 4.2),
+streaming-#     ('The Witcher',         60, 3.9),
+streaming-#     ('Bridgerton',          55, 4.0),
+streaming-#     ('Narcos',              52, 4.6),
+streaming-#     ('Ozark',               56, 4.4),
+streaming-#     ('Succession',          60, 4.7),
+streaming-#     ('The Last of Us',      53, 4.8),
+streaming-#     ('Loki',                45, 4.0),
+streaming-#     ('The Umbrella Academy',48, 3.8),
+streaming-#     ('Sex Education',       50, 4.1);
+INSERT 0 20
+
+streaming=# SELECT COUNT(*) AS total_registros FROM conteudos;
+ total_registros 
+-----------------
+              20
+(1 row)

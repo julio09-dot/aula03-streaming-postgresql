@@ -1,0 +1,6 @@
+# Arquivos temporarios de execucao local
+__pycache__/
+*.pyc
+pgdata/
+*.log
+.venv/

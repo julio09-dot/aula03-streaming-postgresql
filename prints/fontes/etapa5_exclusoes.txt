@@ -1,0 +1,21 @@
+@@TITLE Etapa 5 - Exclusao de 5 registros
+streaming=# DELETE FROM conteudos WHERE nome = 'Sex Education';
+DELETE 1
+
+streaming=# DELETE FROM conteudos WHERE nome = 'Loki';
+DELETE 1
+
+streaming=# DELETE FROM conteudos WHERE nome = 'Bridgerton';
+DELETE 1
+
+streaming=# DELETE FROM conteudos WHERE nome = 'The Umbrella Academy';
+DELETE 1
+
+streaming=# DELETE FROM conteudos WHERE nome = 'La Casa de Papel';
+DELETE 1
+
+streaming=# SELECT COUNT(*) AS total_registros FROM conteudos;
+ total_registros 
+-----------------
+              15
+(1 row)

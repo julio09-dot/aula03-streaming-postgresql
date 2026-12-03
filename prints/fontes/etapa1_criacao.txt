@@ -1,0 +1,29 @@
+@@TITLE Etapa 1 - Criacao do banco e da tabela
+PS C:\Users\I1D35\Desktop\BCD\aula.03> psql -h 127.0.0.1 -p 5433 -U postgres
+psql (17.6)
+Type "help" for help.
+
+postgres=# CREATE DATABASE streaming;
+CREATE DATABASE
+postgres=# \c streaming
+You are now connected to database "streaming" as user "postgres".
+
+streaming=# CREATE TABLE conteudos (
+streaming-#     nome        VARCHAR(150) PRIMARY KEY,
+streaming-#     duracao_min INTEGER      NOT NULL CHECK (duracao_min > 0),
+streaming-#     nota        NUMERIC(2,1) NOT NULL CHECK (nota >= 0 AND nota <= 5)
+streaming-# );
+CREATE TABLE
+
+streaming=# \d conteudos
+                       Table "public.conteudos"
+   Column    |          Type          | Collation | Nullable | Default 
+-------------+------------------------+-----------+----------+---------
+ nome        | character varying(150) |           | not null | 
+ duracao_min | integer                |           | not null | 
+ nota        | numeric(2,1)           |           | not null | 
+Indexes:
+    "conteudos_pkey" PRIMARY KEY, btree (nome)
+Check constraints:
+    "conteudos_duracao_min_check" CHECK (duracao_min > 0)
+    "conteudos_nota_check" CHECK (nota >= 0::numeric AND nota <= 5::numeric)

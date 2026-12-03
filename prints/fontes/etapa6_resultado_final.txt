@@ -1,0 +1,31 @@
+@@TITLE Etapa 6 - Resultado final do catalogo
+streaming=# SELECT nome, duracao_min, nota
+streaming-# FROM conteudos
+streaming-# ORDER BY nota DESC, nome;
+      nome       | duracao_min | nota 
+-----------------+-------------+------
+ Breaking Bad    |          47 |  4.9
+ Peaky Blinders  |          57 |  4.8
+ The Last of Us  |          53 |  4.8
+ Stranger Things |          51 |  4.7
+ Succession      |          60 |  4.7
+ Black Mirror    |          61 |  4.6
+ Dark            |          53 |  4.6
+ Narcos          |          52 |  4.6
+ The Boys        |          62 |  4.5
+ The Crown       |          58 |  4.5
+ Ozark           |          56 |  4.4
+ Wednesday       |          52 |  4.3
+ Round 6         |          54 |  4.2
+ The Witcher     |          60 |  4.2
+ The Mandalorian |          42 |  4.1
+(15 rows)
+
+streaming=# SELECT
+streaming-#     ROUND(AVG(duracao_min), 1) AS media_duracao_min,
+streaming-#     ROUND(AVG(nota), 1)        AS media_nota
+streaming-# FROM conteudos;
+ media_duracao_min | media_nota 
+-------------------+------------
+              54.5 |        4.5
+(1 row)

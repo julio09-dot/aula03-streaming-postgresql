@@ -1,0 +1,45 @@
+@@TITLE Etapa 4 - Atualizacao de 5 registros
+streaming=# UPDATE conteudos
+streaming-# SET nota = 4.2
+streaming-# WHERE nome = 'The Witcher';
+UPDATE 1
+
+streaming=# UPDATE conteudos
+streaming-# SET nota = 4.3
+streaming-# WHERE nome = 'La Casa de Papel';
+UPDATE 1
+
+streaming=# UPDATE conteudos
+streaming-# SET duracao_min = 50,
+streaming-#     nota = 4.0
+streaming-# WHERE nome = 'The Umbrella Academy';
+UPDATE 1
+
+streaming=# UPDATE conteudos
+streaming-# SET duracao_min = 52
+streaming-# WHERE nome = 'Wednesday';
+UPDATE 1
+
+streaming=# UPDATE conteudos
+streaming-# SET nota = 4.6
+streaming-# WHERE nome = 'Black Mirror';
+UPDATE 1
+
+streaming=# SELECT nome, duracao_min, nota
+streaming-# FROM conteudos
+streaming-# WHERE nome IN (
+streaming-#     'The Witcher',
+streaming-#     'La Casa de Papel',
+streaming-#     'The Umbrella Academy',
+streaming-#     'Wednesday',
+streaming-#     'Black Mirror'
+streaming-# )
+streaming-# ORDER BY nome;
+         nome         | duracao_min | nota 
+----------------------+-------------+------
+ Black Mirror         |          61 |  4.6
+ La Casa de Papel     |          50 |  4.3
+ The Umbrella Academy |          50 |  4.0
+ The Witcher          |          60 |  4.2
+ Wednesday            |          52 |  4.3
+(5 rows)

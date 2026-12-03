@@ -1,0 +1,27 @@
+@@TITLE Etapa 3 - Conferencia dos 20 registros
+streaming=# SELECT nome, duracao_min, nota
+streaming-# FROM conteudos
+streaming-# ORDER BY nota DESC, nome;
+         nome         | duracao_min | nota 
+----------------------+-------------+------
+ Breaking Bad         |          47 |  4.9
+ Peaky Blinders       |          57 |  4.8
+ The Last of Us       |          53 |  4.8
+ Stranger Things      |          51 |  4.7
+ Succession           |          60 |  4.7
+ Dark                 |          53 |  4.6
+ Narcos               |          52 |  4.6
+ The Boys             |          62 |  4.5
+ The Crown            |          58 |  4.5
+ Black Mirror         |          61 |  4.4
+ Ozark                |          56 |  4.4
+ Wednesday            |          49 |  4.3
+ Round 6              |          54 |  4.2
+ Sex Education        |          50 |  4.1
+ The Mandalorian      |          42 |  4.1
+ Bridgerton           |          55 |  4.0
+ La Casa de Papel     |          50 |  4.0
+ Loki                 |          45 |  4.0
+ The Witcher          |          60 |  3.9
+ The Umbrella Academy |          48 |  3.8
+(20 rows)
